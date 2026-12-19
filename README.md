@@ -7,9 +7,9 @@ Toposoid is a knowledge base construction platform.(see [Toposoid　Root Project
 [![Unit Test](https://github.com/toposoid/toposoid-sentence-parser-japanese/actions/workflows/action.yml/badge.svg)](https://github.com/toposoid/toposoid-sentence-parser-japanese/actions/workflows/action.yml)
 
 ## Requirements
-Scala version 2.13.x,   
-Sbt version 1.9.0
-[KNP 4.19](https://nlp.ist.i.kyoto-u.ac.jp/?KNP)
+- Scala version 3.3.6
+- Sbt version 1.9.0
+- [KNP 5.0](https://github.com/ku-nlp/knp/)
 
 ## Recommended environment
 * Required: at least 2GB of RAM
@@ -27,11 +27,10 @@ Especially with KnowledgeBaseNode And KnowledgeBase Edge are important
 ```scala
 import com.ideal.linked.toposoid.knowledgebase.regist.model.Knowledge
 import com.ideal.linked.toposoid.protocol.model.parser.KnowledgeForParser
-import io.jvm.uuid.UUID
 
 object Test extends App {
   val sentence = "太郎は本を買いました。"
-  val knowledgeForParser = KnowledgeForParser(UUID.random.toString, UUID.random.toString, Knowledge(sentence, "ja_JP", "{}") )
+  val knowledgeForParser = KnowledgeForParser(java.util.UUID.randomUUID().toString, java.util.UUID.randomUUID().toString, Knowledge(sentence, "ja_JP", "{}") )
   val o = SentenceParser.parse(knowledgeForParser)
   for (element <- o._1) {
     println(element)
