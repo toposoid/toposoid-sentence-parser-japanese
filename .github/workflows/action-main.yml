@@ -3,6 +3,8 @@ on:
   push:
     branches:
       - feature
+    paths-ignore:
+      - 'README.md'      
   workflow_dispatch:
 env:
   PJ_ACTOR: toposoid
@@ -12,7 +14,13 @@ env:
 jobs:
   unit-test_toposoid-sentence-parser-japanese-amd64:    
     uses: ./.github/workflows/action-amd64.yml
+    with:
+      PJ_BRANCH: feature
+      PJ_VERSION: 0.7-SNAPSHOT
     secrets: inherit  
   unit-test_toposoid-sentence-parser-japanese-arm64:
     uses: ./.github/workflows/action-arm64.yml
+    with:
+      PJ_BRANCH: feature
+      PJ_VERSION: 0.7-SNAPSHOT
     secrets: inherit      
