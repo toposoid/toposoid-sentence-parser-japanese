@@ -4,23 +4,23 @@ on:
     branches:
       - main
     paths-ignore:
-      - 'README.md'      
+      - 'README.md'
   workflow_dispatch:
 env:
   PJ_ACTOR: toposoid
   PJ_REPO: toposoid-sentence-parser-japanese
   PJ_BRANCH: main
-  PJ_VERSION: 0.7-SNAPSHOT
+  PJ_VERSION: 0.7
 jobs:
-  unit-test_toposoid-sentence-parser-japanese-amd64:    
+  unit-test_toposoid-sentence-parser-japanese-amd64:
     uses: ./.github/workflows/action-amd64.yml
     with:
       PJ_BRANCH: main
-      PJ_VERSION: 0.7-SNAPSHOT
-    secrets: inherit  
+      PJ_VERSION: 0.7
+    secrets: inherit
   unit-test_toposoid-sentence-parser-japanese-arm64:
     uses: ./.github/workflows/action-arm64.yml
     with:
       PJ_BRANCH: main
-      PJ_VERSION: 0.7-SNAPSHOT
-    secrets: inherit      
+      PJ_VERSION: 0.7
+    secrets: inherit

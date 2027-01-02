@@ -2,7 +2,7 @@ import Dependencies._
 import de.heikoseeberger.sbtheader.License
 
 ThisBuild / scalaVersion     := "3.3.6"
-ThisBuild / version          := "0.7-SNAPSHOT"
+ThisBuild / version          := "0.7"
 ThisBuild / organization     := "com.ideal.linked"
 
 //addCompilerPlugin("org.typelevel" %% "kind-projector" % "0.13.2" cross CrossVersion.full)
@@ -16,10 +16,10 @@ lazy val root = (project in file("."))
       "org.typelevel" %% "cats-core" % "2.9.0"
     ),
     dependencyOverrides += "org.typelevel" %% "cats-core" % "2.9.0" exclude("org.slf4j","slf4j-api"),
-    libraryDependencies += "com.ideal.linked" %% "toposoid-knowledgebase-model" % "0.7-SNAPSHOT" exclude("org.slf4j","slf4j-api"),
-    libraryDependencies += "com.ideal.linked" %% "toposoid-deduction-protocol-model" % "0.7-SNAPSHOT" exclude("org.slf4j","slf4j-api"),
-    libraryDependencies += "com.ideal.linked" %% "scala-common" % "0.7-SNAPSHOT" exclude("org.slf4j","slf4j-api"),
-    libraryDependencies += "com.ideal.linked" %% "toposoid-common" % "0.7-SNAPSHOT" exclude("org.slf4j","slf4j-api"),
+    libraryDependencies += "com.ideal.linked" %% "toposoid-knowledgebase-model" % "0.7" exclude("org.slf4j","slf4j-api"),
+    libraryDependencies += "com.ideal.linked" %% "toposoid-deduction-protocol-model" % "0.7" exclude("org.slf4j","slf4j-api"),
+    libraryDependencies += "com.ideal.linked" %% "scala-common" % "0.7" exclude("org.slf4j","slf4j-api"),
+    libraryDependencies += "com.ideal.linked" %% "toposoid-common" % "0.7" exclude("org.slf4j","slf4j-api"),
     libraryDependencies += "org.playframework" %% "play" % "3.0.7" exclude("org.slf4j","slf4j-api"),
     libraryDependencies += "com.ibm.icu" % "icu4j" % "63.1" exclude("org.slf4j","slf4j-api"),
     libraryDependencies += "commons-lang" % "commons-lang" % "2.6" exclude("org.slf4j","slf4j-api"),
